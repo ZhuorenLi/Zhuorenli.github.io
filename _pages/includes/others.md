@@ -74,6 +74,8 @@ More publications can be found on my [Google Scholar profile](https://scholar.go
 
 ## ***Submitted & Work in Progress:***
 <!-- 💬 -->
+- A Risk-Sensitive and Uncertainty-Aware Decision-Making and Control Framework for Safe and Robust Autonomous Driving, **Zhuoren Li<sup>†</sup>**, Ran Yu<sup>†</sup>, Weiqi Zhang, Ming Liu, Chen Sun and Bo Leng, *IEEE Trans. Intell. Transp. Syst.* (under review).
+
 - Comparison-Based Ordinal Learning for Proactive Driving Risk Assessment, **Zhuoren Li<sup>†</sup>**, Yi Zhong<sup>†</sup>, Weiqi Zhang, Xinrui Zhang, Lu Xiong, Chongfeng Wei and Bo Leng, *Accident Analysis \& Prevention* (under review). [arXiv](https://arxiv.org/abs/2607.11128).
 
 - FeaXDrive: Feasibility-aware Trajectory-Centric Diffusion Planning for End-to-End Autonomous Driving, Baoyun Wang<sup>†</sup>, **Zhuoren Li<sup>†</sup>**, Ming Liu, Xinrui Zhang, Bo Leng and Lu Xiong, *Transp. Res. Part C Emerg. Technol.* (under review). [arXiv](https://arxiv.org/abs/2604.12656).
@@ -86,7 +88,7 @@ More publications can be found on my [Google Scholar profile](https://scholar.go
   
 - Efficient and Flexible Autonomous Parking Planning based on Adaptive Multi-Step Motion Primitives, Bo Leng, Zhiwen Chen, **Zhuoren Li\*** and Lu Xiong, *Journal of Intelligent Transportation Systems*. (under review, R1)
 
-- Hierarchical Sideslip and Road Bank Angle Estimation Using Image-Quality–Aware Visual Integration and Online Tire Model Learning, Letian Gao, Liang Shao, Xoapxin Bao, **Zhuoren Li\***, Hailong Huang, Lu Xiong and Jiawei Xiang, *IEEE Trans. Veh. Technol.* (under review).
+- Hierarchical Sideslip and Road Bank Angle Estimation Using Image-Quality–Aware Visual Integration and Online Tire Model Learning, Letian Gao, Liang Shao, Xoapxin Bao, **Zhuoren Li**, Hailong Huang, Lu Xiong and Jiawei Xiang, *IEEE Trans. Veh. Technol.* (under review).
 
 
 
